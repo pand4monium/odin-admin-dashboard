@@ -4,7 +4,8 @@ main {
     background-color: var(--dull-primary-color);
 
     display: grid;
-    grid-template-columns: 3fr 1fr;
+    grid-template-columns: 11fr 5fr;
+    gap: 10px;
     
     padding: 15px;
 }
@@ -16,7 +17,7 @@ main {
 }
 
 .label {
-    padding: 0 15px;
+    padding: 4px 15px;
     font-weight: bold;
 }
 
@@ -38,12 +39,12 @@ main {
     justify-content: space-between;
 }
 
-.card-title {
+.card-title, .announcement-title{
     font-weight: bold;
     padding: 0 0 10px 0;
 }
 
-.card-content {
+.card-content, .announcement-text {
     font-size: 12px;
     color: rgb(121, 121, 121);
 }
@@ -68,7 +69,62 @@ main {
 }
 
 .rightcol {
-    display: grid;
-    grid-row: 1fr 1fr;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
     padding: 0 10px;
+}
+
+.announcements {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.announcement-grid, .trending-grid {
+    background-color: whitesmoke;
+    border-radius: 10px;
+    padding: 10px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.trending-grid {
+    margin-top: 5px;
+}
+
+.announcement-card:nth-of-type(n+2) {
+    border-top: lightgray solid 1px;
+    padding-top: 5px;
+}
+
+.trending-card:nth-of-type(n+2) {
+    border-top: lightgray solid 1px;
+    padding-top: 15px;
+}
+
+.trending-card {
+    display: flex;
+    gap: 15px;
+    padding: 10px 0;
+}
+
+.trending-profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+}
+
+.trending-info {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    gap: 2px;
+}
+
+.trending-title {
+    color: rgb(121, 121, 121);
+    font-size: 12px;
 }
