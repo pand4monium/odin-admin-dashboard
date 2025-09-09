@@ -1,15 +1,21 @@
+* {
+    --primary-color: rgb(40, 108, 219);
+}
+
 body {
     display: grid;
-    grid: 1fr 4fr / 1fr 4fr;
-    border: black solid 5px;
+    grid: auto 1fr / 1fr 4fr;
+    padding: 0;
+    margin: 0;
     font-family: "Roboto", sans-serif;
+    height: 100vh;
 }
 
 .sidebar {
     grid-area: 1 / 1 / span 2 / span 1;
 
     color: white;
-    background-color: rgb(40, 108, 219);
+    background-color: var(--primary-color);
     font-weight: bold;
 
     display: flex;
@@ -63,7 +69,12 @@ header {
     flex-direction: row;
 
     justify-content: space-between;
-    padding: 10px;
+    padding: 20px 20px 0 20px;
+}
+
+.topbar > .searchbar > button {
+    border: none;
+    background-color: white;
 }
 
 .profile-icon {
@@ -110,7 +121,52 @@ header {
 .lowerbar {
     display: flex;
     flex-direction: row;
+    padding: 20px;
+    justify-content: space-between;
+    gap: 20px;
 }
+
+.large-profile-icon {
+    display: flex;
+    gap: 10px;
+    justify-items: center;
+    align-items: center;
+    width: 100%
+}
+
+.button-menu {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-shrink: 1;
+}
+
+.button-menu > button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    height: 40px;
+    width: clamp(40px, 80px, 100px);
+    flex: 1 1 0;
+    padding: 0 12px;
+    align-items: center;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.greeting-name {
+    font-weight: bold;
+    font-size: 14px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.greeting-name div:first-child {
+    font-size: 12px;
+}
+
 
 
 .menu-icon, .icon , .search-icon{
@@ -120,4 +176,8 @@ header {
 
 main {
     background-color: grey;
+}
+
+button:hover {
+    cursor: pointer;
 }
