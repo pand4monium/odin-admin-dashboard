@@ -1,3 +1,74 @@
-* {
-    --primary-color: rgb(40, 108, 219);
+
+
+main {
+    background-color: var(--dull-primary-color);
+
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    
+    padding: 15px;
+}
+
+.leftcol {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.label {
+    padding: 0 15px;
+    font-weight: bold;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.card {
+    background-color: whitesmoke;
+    padding: 10px;
+    border-radius: 10px;
+    border-left: orange solid 8px;
+    min-height: 200px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-title {
+    font-weight: bold;
+    padding: 0 0 10px 0;
+}
+
+.card-content {
+    font-size: 12px;
+    color: rgb(121, 121, 121);
+}
+
+.card-actions-menu {
+    align-self: flex-end;
+    display: flex;
+    gap: 10px;
+}
+
+.card-actions {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    width: 25px;
+    height: 25px;
+}
+
+.rightcol {
+    display: grid;
+    grid-row: 1fr 1fr;
+    padding: 0 10px;
 }

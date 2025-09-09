@@ -1,5 +1,6 @@
 * {
     --primary-color: rgb(40, 108, 219);
+    --dull-primary-color: rgb(174, 201, 245);
 }
 
 body {
@@ -18,8 +19,4 @@ button:hover {
 .menu-icon, .icon , .search-icon{
     width: 18px;
     height: auto;
-}
-
-main {
-    background-color: grey;
 }
