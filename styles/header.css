@@ -40,13 +40,14 @@ header {
 .searchbar {
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: left;
     gap: 10px;
+    flex: 1;
 }
 
 .searchbar > input {
-    height: 25px;
-    width: clamp(100px, 200px, 500px);
+    height: 30px;
+    width: clamp(100px, 80%, 400px);
     border-radius: 20px;
 }
 
@@ -91,7 +92,7 @@ header {
     border: none;
     border-radius: 25px;
     height: 40px;
-    width: clamp(40px, 80px, 100px);
+    width: clamp(40px, 80px, 150px);
     flex: 1 1 0;
     padding: 0 12px;
     align-items: center;
