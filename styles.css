@@ -53,8 +53,71 @@ body {
     height: auto;
 }
 
+header {
+    display: flex;
+    flex-direction: column;
+}
 
-.menu-icon, .icon {
+.topbar {
+    display: flex;
+    flex-direction: row;
+
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.profile-icon {
+    width: 30px;
+    height: 30px;
+
+    border: rgb(173, 173, 173) solid 1px;
+    border-radius: 30px;
+}
+
+.profile-image {
+    width: 40px;
+    height: 40px;
+
+    border: rgb(174, 173, 173) solid 1px;
+    border-radius: 25px;
+}
+
+.searchbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.searchbar > input {
+    height: 25px;
+    width: clamp(100px, 200px, 500px);
+    border-radius: 20px;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.topbar-right > span {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.lowerbar {
+    display: flex;
+    flex-direction: row;
+}
+
+
+.menu-icon, .icon , .search-icon{
     width: 18px;
     height: auto;
+}
+
+main {
+    background-color: grey;
 }
