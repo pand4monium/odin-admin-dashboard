@@ -1,0 +1,21 @@
+body {
+    display: grid;
+    grid: 1fr 4fr / 1fr 4fr;
+    border: black solid 5px;
+}
+
+.sidebar {
+    grid-area: 1 / 1 / span 2 / span 1;
+
+    color: white;
+    background-color: rgb(19, 104, 239);
+}
+
+
+
+
+
+.menu-icon, .icon {
+    width: 30px;
+    height: auto;
+}
