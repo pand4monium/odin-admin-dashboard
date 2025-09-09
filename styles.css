@@ -2,20 +2,59 @@ body {
     display: grid;
     grid: 1fr 4fr / 1fr 4fr;
     border: black solid 5px;
+    font-family: "Roboto", sans-serif;
 }
 
 .sidebar {
     grid-area: 1 / 1 / span 2 / span 1;
 
     color: white;
-    background-color: rgb(19, 104, 239);
+    background-color: rgb(40, 108, 219);
+    font-weight: bold;
+
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    padding: 15px;
+}
+
+.menu {
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 5px;
+}
+
+.menu > li {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.menu > li > a {
+    text-decoration: none;
+    color: white;
+}
+
+.dashboard {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 24px;
+}
+
+.large-icon {
+    width: 30px;
+    height: auto;
 }
 
 
-
-
-
 .menu-icon, .icon {
-    width: 30px;
+    width: 18px;
     height: auto;
 }
